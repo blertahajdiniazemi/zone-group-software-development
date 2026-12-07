@@ -9,6 +9,9 @@
    ===================================================================== */
 (function () {
   "use strict";
+  /* ZONE GROUP i18n: Albanian text -> visitor's language (zg/zg-i18n.js) */
+  var zgT = (window.ZGI18N && window.ZGI18N.t) || function (s) { return s; };
+
 
   var D = window.ZONE_SOFTWARE || {};
   var CONTACT = D.CONTACT || {};
@@ -500,22 +503,22 @@
 
       if (!ok) {
         if (status) {
-          status.textContent = "Kontrolloni fushat e shënuara.";
+          status.textContent = zgT("Kontrolloni fushat e shënuara.");
           status.classList.add("form__status--error");
         }
         return;
       }
 
       var body =
-        "Emri: " + name + "\n" +
-        (company ? "Kompania: " + company + "\n" : "") +
-        "Email: " + email + "\n" +
-        (phone ? "Telefon: " + phone + "\n" : "") +
-        "Lloji i projektit: " + picked.join(", ") + "\n\n" +
-        "Përshkrimi:\n" + message + "\n";
+        zgT("Emri: ") + name + "\n" +
+        (company ? zgT("Kompania: ") + company + "\n" : "") +
+        zgT("Email: ") + email + "\n" +
+        (phone ? zgT("Telefon: ") + phone + "\n" : "") +
+        zgT("Lloji i projektit: ") + picked.join(", ") + "\n\n" +
+        zgT("Përshkrimi:\n") + message + "\n";
 
       var href = "mailto:" + (CONTACT.EMAIL || "") +
-        "?subject=" + encodeURIComponent("Kërkesë për ofertë — " + picked.join(", ")) +
+        "?subject=" + encodeURIComponent(zgT("Kërkesë për ofertë — ") + picked.join(", ")) +
         "&body=" + encodeURIComponent(body);
 
       window.location.href = href;
