@@ -1940,7 +1940,9 @@ img { display: block; max-width: 100%; }
   transition: border-color 0.35s ease, background 0.35s ease;
 }
 
-.input::placeholder { color: var(--text-faint); }
+/* Form hints: muted but readable (5:1 on the field), same treatment
+   on every Zone Group form. */
+.input::placeholder { color: #808489; opacity: 1; }
 
 .input:focus {
   outline: none;

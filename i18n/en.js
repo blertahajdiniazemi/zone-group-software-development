@@ -101,7 +101,6 @@ window.ZGI18N && ZGI18N.add({
     "Telefon": "Phone",
     "Orari": "Hours",
     "Emri dhe mbiemri": "Full name",
-    "EMRI MBIEMRI": "FULL NAME",
     "Kompania": "Company",
     "(opsionale)": "(optional)",
     "Emri i kompanisë": "Company name",
@@ -355,5 +354,15 @@ window.ZGI18N && ZGI18N.add({
     "Kërkesë për ofertë —": "Quote request —",
     /* ---- composed at runtime / other ---- */
     "Asnjë shërbim në këtë kategori.": "No services in this category."
+  },
+  /* Form hints. A hint can share its label's Albanian words yet need
+     other English (label "Full name", hint "First and last name"),
+     so the hints are listed here for the placeholder only. */
+  attributes: {
+    placeholder: {
+      "Emri dhe mbiemri": "First and last name",
+      "Emri i kompanisë": "Company name",
+      "emri@kompania.com": "name@company.com"
+    }
   }
 });
